@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+   <link rel="icon" type="image/jpg" href="images/logo.jpg"/>
+
+</head>
+<body>
+  <header>
+    <h1>📸 My Image Gallery</h1>
+  </header>
+  
+  <main>
+    <div id="gallery" class="gallery-container">
+      <!-- Images JavaScript se load hongi -->
+    </div>
+  </main>
+
+  <!-- Lightbox Popup -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <span class="prev">&#10094;</span>
+    <img class="lightbox-img" id="lightbox-img">
+    <span class="next">&#10095;</span> <!-- Right Arrow -->
+    <div id="counter" class="counter"></div>
+    <button id="playPauseBtn" class="play-pause">⏸ Pause</button>
+    <button id="fullscreenBtn" class="fullscreen">🔳 Fullscreen</button>
+    <button id="zoomInBtn" class="zoom">🔍➕</button>
+  <button id="zoomOutBtn" class="zoom">🔍➖</button>
+
+
+<!-- Thumbnails strip -->
+  <div id="thumbnails" class="thumbnails"></div>
+
+  </div>
+
+  <footer>
+    <p>Made with ❤ using HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
